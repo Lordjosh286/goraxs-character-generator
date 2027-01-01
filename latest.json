@@ -1,0 +1,12 @@
+{
+ "version": "1.1.0",
+ "file": "Gorax-Update-1.1.0.goraxupdate",
+ "size": 8021151,
+ "sha512": "c9956e1c35878552bbbabc476f9f4cd22396a85f497cf3da13778ec4f291e2017ca6c8fd775ca76d807b80f754984f9e1df7fb8c206a0eb8d10f7d2c9979693c",
+ "needs": "1.1.0",
+ "notes": [
+  "A new name and a new icon.",
+  "A front page, a quick builder, suggestions, help with the words, one search box, undo, and bigger text.",
+  "It can update itself."
+ ]
+}
