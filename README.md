@@ -9,7 +9,7 @@ A character builder and a game table for **Vaelendra: The Unwritten Chronicles**
 
 ## Download
 
-**[Download Gorax Character Generator Setup.exe](https://github.com/Lordjosh286/goraxs-character-generator/raw/main/Gorax%20Character%20Generator%20Setup.exe)** (version 1.1.0, 94 MB, for 64-bit Windows 10 or 11)
+**[Download Gorax Character Generator Setup.exe](https://github.com/Lordjosh286/goraxs-character-generator/raw/main/Gorax%20Character%20Generator%20Setup.exe)** (version 1.2.0, 94 MB, for 64-bit Windows 10 or 11)
 
 1. Download the file, and double-click it.
 2. Windows may say that it protected your PC. That's because the program isn't signed, which costs money every year. If you downloaded it from this page, choose **More info**, and then **Run anyway**.
@@ -43,6 +43,17 @@ The quickest way is **Quick character**. It asks five questions, suggests three 
 - **Find out what a word means:** point at any word with dots under it.
 - **Undo a mistake:** press **Undo**, or **Ctrl+Z**.
 - **Find anything:** press **Ctrl+K**, and type a spell, a rule, a creature, or a character.
+
+## Print your character
+
+On the sheet, press **Print**, and choose either one:
+
+- **The plain one** is short, and easy on the ink. It can have all of the words with it.
+- **The one with the lanterns** is three pages. You can go on typing in it after you've saved it.
+
+It remembers which one you chose.
+
+![The sheet with the lanterns](pictures/printed-sheet.png)
 
 ## Run a game
 
@@ -82,7 +93,12 @@ They're on your own computer, and nowhere else. To see the files, go to **Settin
 
 If you delete a character by accident, press **Undo** on the message that pops up. After that, the file is still in a folder called "thrown away." Uninstalling the program doesn't delete your characters.
 
-## What's new in 1.1.0
+## What's new in 1.2.0
+
+- When you print a character, you can choose either of two sheets: the plain one, or the one with the lanterns.
+- You can still type on the one with the lanterns after you save it.
+
+## What was new in 1.1.0
 
 - It has a new name and a new icon.
 - There's a proper front page, and the buttons say what they do.
@@ -104,4 +120,4 @@ That material has been modified and added to. Many of its creatures, magic items
 
 This isn't an official product of Wizards of the Coast, and they haven't approved it or had anything to do with it.
 
-The letters are Alegreya, Alegreya Sans, and Alegreya SC, by Juan Pablo del Peral and Huerta Tipográfica, under the SIL Open Font License. The program runs on Electron, and the licenses for that are in its own folder.
+The letters are Alegreya, Alegreya Sans, and Alegreya SC, by Juan Pablo del Peral and Huerta Tipográfica, under the SIL Open Font License. The program runs on Electron, and the licenses for that are in its own folder. It fills in the printed sheet with pdf-lib, by Andrew Dillon, under the MIT license.
